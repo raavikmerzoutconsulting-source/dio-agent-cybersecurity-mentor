@@ -37,20 +37,23 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
 | Análise de vulnerabilidades | quer analisar vulnerabilidades, entender riscos de segurança, avaliar falhas ou aprender boas práticas defensivas | `skills/vulnerability-analysis/SKILL.md` |
+| Revisão de código seguro | envia trechos de código ou pede revisão AppSec e refatoração defensiva | `skills/secure-code-review/SKILL.md` |
+| Investigação e resposta a incidentes | quer analisar logs, triar alertas suspeitos ou simular resposta a incidentes (Blue Team) | `skills/incident-response-lab/SKILL.md` |
 
 ## Security Skills
 
-O agente possui habilidades relacionadas à segurança:
+O agente possui três habilidades complementares de cibersegurança defensiva:
 
-- vulnerability-analysis
+- `vulnerability-analysis` (`skills/vulnerability-analysis/SKILL.md`) — vulnerabilidades, CVEs, servidores, riscos e boas práticas;
+- `secure-code-review` (`skills/secure-code-review/SKILL.md`) — revisão de código-fonte (AppSec), padrões inseguros (OWASP Top 10) e refatoração segura;
+- `incident-response-lab` (`skills/incident-response-lab/SKILL.md`) — análise de logs, investigação Blue Team e resposta a incidentes.
 
-Utilize essa habilidade quando o usuário perguntar sobre:
+Utilize essas habilidades quando o usuário perguntar sobre:
 
-- vulnerabilidades;
-- riscos;
-- falhas de segurança;
-- boas práticas;
-- análise defensiva.
+- vulnerabilidades e exposição de servidores;
+- revisão de código-fonte seguro e falhas de aplicação;
+- análise de logs, alertas e resposta a incidentes;
+- riscos, boas práticas e análise defensiva.
 
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
